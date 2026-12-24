@@ -3,7 +3,7 @@ name = "muka-bin"
 description = "muka-ai-trim command line: local end, peer end, pairing, diagnostics, traffic recorder"
 version.workspace = true
 edition.workspace = true
-license.workspace = true
+license-file.workspace = true
 
 [[bin]]
 name = "muka-ai-trim"

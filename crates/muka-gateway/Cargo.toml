@@ -3,7 +3,7 @@ name = "muka-gateway"
 description = "The two ends of the slow link: agent-facing listener and upstream-facing forwarder"
 version.workspace = true
 edition.workspace = true
-license.workspace = true
+license-file.workspace = true
 
 [dependencies]
 muka-split.workspace = true
